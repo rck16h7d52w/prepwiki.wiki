@@ -1,7 +1,7 @@
 
 https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
 
-<b>Hash function<\b>
+<b>Hash function</b>
 A hash function is any function that can be used to map a data set of an arbitrary size to a data set of a fixed size, which falls into the hash table. The values returned by a hash function are called hash values, hash codes, hash sums, or simply hashes.
 
 To achieve a good hashing mechanism, It is important to have a good hash function with the following basic requirements:
